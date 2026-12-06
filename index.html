@@ -205,6 +205,30 @@
     border-radius:16px;pointer-events:none;
   }
   .portrait figcaption{margin-top:26px;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted-2)}
+  /* the principal's plate, in place of a photograph */
+  .portrait--plate .plate{
+    position:relative;aspect-ratio:1;border-radius:16px;overflow:hidden;
+    display:grid;place-items:center;
+    background:
+      radial-gradient(115% 85% at 50% -6%, rgba(255,52,21,.20), rgba(255,52,21,0) 62%),
+      linear-gradient(158deg,#141922 0%,#0b0f14 58%,#090c10 100%);
+    border:1px solid rgba(244,241,234,.08);
+  }
+  .portrait--plate .plate::before{
+    content:"";position:absolute;inset:18px;border:1px solid rgba(244,241,234,.09);border-radius:10px;
+  }
+  .portrait--plate .plate::after{
+    content:"";position:absolute;left:50%;top:50%;width:74%;aspect-ratio:1;transform:translate(-50%,-50%);
+    border-radius:50%;border:1px solid rgba(255,52,21,.16);
+  }
+  .portrait--plate img{
+    width:44%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:0;
+    position:relative;z-index:1;filter:drop-shadow(0 16px 38px rgba(255,52,21,.30));
+  }
+  .portrait--plate .plate-label{
+    position:absolute;left:0;right:0;bottom:clamp(18px,4%,34px);z-index:1;text-align:center;
+    font-size:.52rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted-2);
+  }
   .founder h2{font-size:clamp(2rem,4vw,3rem);margin:.9rem 0 .35rem}
   .role{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-bottom:1.3rem}
   .founder p.bio{color:var(--muted);max-width:46ch}
@@ -443,8 +467,11 @@
 
   <section id="founder">
     <div class="wrap founder-grid founder">
-      <figure class="portrait reveal">
-        <img src="assets/founder-studio-duo.webp" width="1000" height="1000" alt="Portrait of Luci Gevorkian, founder of Newera Capital Enterprise LLC" loading="lazy" />
+      <figure class="portrait portrait--plate reveal">
+        <div class="plate">
+          <img src="assets/logo-mark-transparent.svg" alt="" aria-hidden="true" width="64" height="64" loading="lazy" />
+          <span class="plate-label">Newera Capital Enterprise</span>
+        </div>
         <figcaption>Los Angeles, California</figcaption>
       </figure>
       <div class="reveal">
