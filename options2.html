@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Newera Capital — B and C, gold vs red glow</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<style>
+  :root{--ink:#0b0f14;--paper:#f4f1ea;--muted:#8b95a1;--gold:#c8a24a;--red:#ff3b30;--line:rgba(244,241,234,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#101419;color:var(--paper)}
+  .wrap{max-width:1040px;margin:0 auto;padding:34px 20px 90px}
+  h1{font-family:Georgia,serif;font-weight:500;font-size:1.5rem;margin:0 0 .3rem}
+  .sub{color:var(--muted);font-size:.88rem;margin-bottom:28px;line-height:1.6}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .card{border:1px solid var(--line);border-radius:18px;background:#0b0f14;overflow:hidden}
+  .card h2{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .stage{display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,40px);padding:34px 16px;flex-wrap:wrap}
+  .stage figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+  .stage figcaption{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .sizes{display:flex;gap:20px;align-items:flex-end;justify-content:center;padding:0 16px 22px}
+  .sizes div{display:flex;flex-direction:column;align-items:center;gap:6px}
+  .sizes small{font-size:.6rem;color:var(--muted)}
+  .light{background:#f4f1ea;display:flex;gap:24px;align-items:center;justify-content:center;padding:22px 16px}
+  .note{color:var(--muted);font-size:.82rem;line-height:1.7;margin-top:22px}
+  .note b{color:var(--paper)}
+  .pick{border:1px solid rgba(255,59,48,.4)}
+  @media (max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>B and C — gold vs glowing red</h1>
+  <div class="sub">Same geometry, two treatments. The red version is a soft neon glow behind the accent element; everything else stays ink and paper.</div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="2.6" result="blur"/>
+        <feMerge>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="blur"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+    </defs>
+
+    <!-- B gold -->
+    <symbol id="bGold" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15" fill="#0b0f14"/>
+      <rect x="16" y="38" width="6.5" height="12" rx="1.6" fill="#f4f1ea" fill-opacity=".85"/>
+      <rect x="28.75" y="30" width="6.5" height="20" rx="1.6" fill="#f4f1ea" fill-opacity=".85"/>
+      <rect x="41.5" y="21" width="6.5" height="29" rx="1.6" fill="#c8a24a"/>
+      <path d="M19 33 L45 15.5" stroke="#c8a24a" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".9"/>
+      <circle cx="45" cy="15.5" r="2.2" fill="#c8a24a"/>
+    </symbol>
+    <symbol id="bGoldTr" viewBox="0 0 64 64">
+      <rect x="16" y="38" width="6.5" height="12" rx="1.6" fill="#0b0f14" fill-opacity=".85"/>
+      <rect x="28.75" y="30" width="6.5" height="20" rx="1.6" fill="#0b0f14" fill-opacity=".85"/>
+      <rect x="41.5" y="21" width="6.5" height="29" rx="1.6" fill="#a9832f"/>
+      <path d="M19 33 L45 15.5" stroke="#a9832f" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".95"/>
+      <circle cx="45" cy="15.5" r="2.2" fill="#a9832f"/>
+    </symbol>
+
+    <!-- B red glow -->
+    <symbol id="bRed" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15" fill="#0b0f14"/>
+      <rect x="16" y="38" width="6.5" height="12" rx="1.6" fill="#f4f1ea" fill-opacity=".8"/>
+      <rect x="28.75" y="30" width="6.5" height="20" rx="1.6" fill="#f4f1ea" fill-opacity=".8"/>
+      <g filter="url(#glow)">
+        <rect x="41.5" y="21" width="6.5" height="29" rx="1.6" fill="#ff3b30"/>
+        <path d="M19 33 L45 15.5" stroke="#ff6b61" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="45" cy="15.5" r="2.4" fill="#ff8a80"/>
+      </g>
+    </symbol>
+    <symbol id="bRedTr" viewBox="0 0 64 64">
+      <rect x="16" y="38" width="6.5" height="12" rx="1.6" fill="#0b0f14" fill-opacity=".85"/>
+      <rect x="28.75" y="30" width="6.5" height="20" rx="1.6" fill="#0b0f14" fill-opacity=".85"/>
+      <g filter="url(#glow)">
+        <rect x="41.5" y="21" width="6.5" height="29" rx="1.6" fill="#e0271d"/>
+        <path d="M19 33 L45 15.5" stroke="#e0271d" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="45" cy="15.5" r="2.4" fill="#e0271d"/>
+      </g>
+    </symbol>
+
+    <!-- C gold -->
+    <symbol id="cGold" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15" fill="#0b0f14"/>
+      <path d="M13 41a19 19 0 0 1 38 0Z" fill="#c8a24a"/>
+      <path d="M10 41h44" stroke="#f4f1ea" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="32" cy="51" r="2.4" fill="#f4f1ea" fill-opacity=".7"/>
+    </symbol>
+    <symbol id="cGoldTr" viewBox="0 0 64 64">
+      <path d="M13 41a19 19 0 0 1 38 0Z" fill="#a9832f"/>
+      <path d="M10 41h44" stroke="#0b0f14" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="32" cy="51" r="2.4" fill="#0b0f14" fill-opacity=".7"/>
+    </symbol>
+
+    <!-- C red glow -->
+    <symbol id="cRed" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="15" fill="#0b0f14"/>
+      <g filter="url(#glow)">
+        <path d="M13 41a19 19 0 0 1 38 0Z" fill="#ff3b30"/>
+      </g>
+      <path d="M10 41h44" stroke="#f4f1ea" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="32" cy="51" r="2.4" fill="#ff8a80"/>
+    </symbol>
+    <symbol id="cRedTr" viewBox="0 0 64 64">
+      <g filter="url(#glow)">
+        <path d="M13 41a19 19 0 0 1 38 0Z" fill="#e0271d"/>
+      </g>
+      <path d="M10 41h44" stroke="#0b0f14" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="32" cy="51" r="2.4" fill="#e0271d"/>
+    </symbol>
+  </svg>
+
+  <div class="grid">
+    <div class="card">
+      <h2>B — Ascent</h2>
+      <div class="stage">
+        <figure><svg width="104" height="104" viewBox="0 0 64 64"><use href="#bGold"/></svg><figcaption>gold</figcaption></figure>
+        <figure><svg width="104" height="104" viewBox="0 0 64 64"><use href="#bRed"/></svg><figcaption>red glow</figcaption></figure>
+      </div>
+      <div class="sizes">
+        <div><svg width="48" height="48" viewBox="0 0 64 64"><use href="#bRed"/></svg><small>48</small></div>
+        <div><svg width="32" height="32" viewBox="0 0 64 64"><use href="#bRed"/></svg><small>32</small></div>
+        <div><svg width="24" height="24" viewBox="0 0 64 64"><use href="#bRed"/></svg><small>24</small></div>
+        <div><svg width="16" height="16" viewBox="0 0 64 64"><use href="#bRed"/></svg><small>16</small></div>
+      </div>
+      <div class="light">
+        <svg width="56" height="56" viewBox="0 0 64 64"><use href="#bGoldTr"/></svg>
+        <svg width="56" height="56" viewBox="0 0 64 64"><use href="#bRedTr"/></svg>
+      </div>
+    </div>
+
+    <div class="card pick">
+      <h2>C — Dawn</h2>
+      <div class="stage">
+        <figure><svg width="104" height="104" viewBox="0 0 64 64"><use href="#cGold"/></svg><figcaption>gold</figcaption></figure>
+        <figure><svg width="104" height="104" viewBox="0 0 64 64"><use href="#cRed"/></svg><figcaption>red glow</figcaption></figure>
+      </div>
+      <div class="sizes">
+        <div><svg width="48" height="48" viewBox="0 0 64 64"><use href="#cRed"/></svg><small>48</small></div>
+        <div><svg width="32" height="32" viewBox="0 0 64 64"><use href="#cRed"/></svg><small>32</small></div>
+        <div><svg width="24" height="24" viewBox="0 0 64 64"><use href="#cRed"/></svg><small>24</small></div>
+        <div><svg width="16" height="16" viewBox="0 0 64 64"><use href="#cRed"/></svg><small>16</small></div>
+      </div>
+      <div class="light">
+        <svg width="56" height="56" viewBox="0 0 64 64"><use href="#cGoldTr"/></svg>
+        <svg width="56" height="56" viewBox="0 0 64 64"><use href="#cRedTr"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>What changed</b> — the accent element carries a soft red neon glow. On the dark tile it reads
+    hot; on white it switches to a deeper red without the bloom. The rest of the mark stays paper.
+    Tell me <b>B or C</b>, and whether the site's gold accents (buttons, links, rules) should go red too
+    or stay gold.
+  </div>
+</div>
+</body>
+</html>
