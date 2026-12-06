@@ -1,7 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Newera Capital monogram">
-  <g fill="none" stroke-width="5" stroke-linecap="butt">
-    <path d="M22 19v26" stroke="#f4f1ea"/>
-    <path d="M42 19v26" stroke="#f4f1ea"/>
-    <path d="M22 19l20 26" stroke="#c8a24a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Newera Capital mark">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g fill="#f4f1ea" fill-opacity="0.82">
+    <rect x="16" y="38" width="6.5" height="12" rx="1.6"/>
+    <rect x="28.75" y="30" width="6.5" height="20" rx="1.6"/>
+  </g>
+  <g filter="url(#glow)">
+    <rect x="41.5" y="21" width="6.5" height="29" rx="1.6" fill="#ff3b30"/>
+    <path d="M19 33 L45 15.5" stroke="#ff6b61" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <circle cx="45" cy="15.5" r="2.4" fill="#ff8a80"/>
   </g>
 </svg>

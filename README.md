@@ -14,15 +14,16 @@ Brand sheet: http://127.0.0.1:8080/brand.html
 
 ## Brand
 
-- `assets/logo-mark.svg` — tile monogram (app icon style)
-- `assets/logo-mark-transparent.svg` — monogram for dark backgrounds
-- `assets/logo-mark-ink.svg` — monogram for light backgrounds
+- `assets/logo-mark.svg` — tile mark (app icon style)
+- `assets/logo-mark-transparent.svg` — mark for dark backgrounds
+- `assets/logo-mark-ink.svg` — mark for light backgrounds
 - `assets/logo-lockup-dark.svg` / `logo-lockup-light.svg` — horizontal lockup
 - `assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png`
 - `assets/og-image.jpg` — 1200×630 social share card
 
-The mark: an N whose diagonal is gold — two uprights in paper, one rising stroke. Gold `#c8a24a`,
-ink `#0b0f14`, paper `#f4f1ea`. Serif for names, sans for labels.
+The mark: three ascending bars — two in paper, the tallest in red with a soft neon glow, crossed by
+a rising line and a hot dot. Red `#ff3b30`, ink `#0b0f14`, paper `#f4f1ea`. The site's accent
+colour is the same red; text on red is ink, never paper. Serif for names, sans for labels.
 
 ## Photography
 
