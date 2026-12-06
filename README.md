@@ -22,7 +22,7 @@ Brand sheet: http://127.0.0.1:8080/brand.html
 - `assets/og-image.jpg` — 1200×630 social share card
 
 The mark: three ascending bars — two in paper, the tallest in red with a soft neon glow, crossed by
-a rising line and a hot dot. Red `#ff3b30`, ink `#0b0f14`, paper `#f4f1ea`. The site's accent
+a rising line and a hot dot. Fire red `#ff3415` (glow `#ff8a5c`), ink `#0b0f14`, paper `#f4f1ea`. The site's accent
 colour is the same red; text on red is ink, never paper. Serif for names, sans for labels.
 
 ## Photography
