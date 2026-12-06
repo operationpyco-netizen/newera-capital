@@ -35,8 +35,8 @@
     --paper:#f4f1ea;
     --muted:#9aa4b0;
     --muted-2:#6b7684;
-    --accent:#ff3b30;
-    --accent-soft:rgba(255,59,48,.18);
+    --accent:#ff3415;
+    --accent-soft:rgba(255,52,21,.18);
     --line:rgba(244,241,234,.10);
     --line-strong:rgba(244,241,234,.18);
     --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
@@ -58,7 +58,7 @@
   .eyebrow{
     display:inline-flex;align-items:center;gap:.6rem;
     font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--accent);font-weight:600;
+    color:var(--accent);font-weight:600;text-shadow:0 0 18px rgba(255,52,21,.35);
   }
   .eyebrow::before{content:"";width:28px;height:1px;background:var(--accent);opacity:.7}
   h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.12;margin:0}
@@ -86,8 +86,8 @@
     white-space:nowrap;
   }
   .btn:hover{transform:translateY(-1px)}
-  .btn-gold{background:var(--accent);color:#12161b;box-shadow:0 10px 30px rgba(255,59,48,.16)}
-  .btn-gold:hover{background:#ff5a50;box-shadow:0 14px 38px rgba(255,59,48,.3)}
+  .btn-gold{background:linear-gradient(135deg,#ff4517,#ff1f05);color:#12161b;box-shadow:0 10px 30px rgba(255,52,21,.22),inset 0 1px 0 rgba(255,255,255,.25)}
+  .btn-gold:hover{background:linear-gradient(135deg,#ff6334,#ff2a0b);box-shadow:0 16px 44px rgba(255,52,21,.38),inset 0 1px 0 rgba(255,255,255,.3)}
   .btn-ghost{border-color:var(--line-strong);color:var(--paper)}
   .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
   .menu-btn{display:none;background:none;border:0;color:var(--paper);padding:8px;cursor:pointer}
@@ -98,8 +98,9 @@
   .hero::before{
     content:"";position:absolute;inset:-20% -10% auto -10%;height:90%;
     background:
-      radial-gradient(ellipse at 18% 0%,rgba(255,59,48,.18),transparent 58%),
-      radial-gradient(ellipse at 88% 22%,rgba(72,124,160,.14),transparent 55%);
+      radial-gradient(ellipse at 18% 0%,rgba(255,52,21,.24),transparent 58%),
+      radial-gradient(ellipse at 82% 46%,rgba(255,82,30,.10),transparent 52%),
+      radial-gradient(ellipse at 88% 22%,rgba(72,124,160,.12),transparent 55%);
     pointer-events:none;
   }
   .hero::after{
@@ -112,6 +113,13 @@
   .hero .wrap{position:relative;z-index:1}
   .hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem);max-width:16ch;margin:1.4rem 0 1.6rem}
   .hero h1 em{font-style:italic;color:var(--accent)}
+  @supports (-webkit-background-clip:text){
+    .hero h1 em{
+      background:linear-gradient(100deg,#ff8a5c 0%,#ff3d18 55%,#ff1f05 100%);
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+      filter:drop-shadow(0 0 22px rgba(255,60,20,.25));
+    }
+  }
   .lede{max-width:58ch;color:var(--muted);font-size:clamp(1rem,1.6vw,1.14rem)}
   .cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.4rem}
   .meta-row{
@@ -191,13 +199,13 @@
   .contact{position:relative;overflow:hidden}
   .contact::before{
     content:"";position:absolute;inset:auto 0 -40% 0;height:80%;
-    background:radial-gradient(ellipse at 50% 100%,rgba(255,59,48,.14),transparent 62%);
+    background:radial-gradient(ellipse at 50% 100%,rgba(255,52,21,.14),transparent 62%);
     pointer-events:none;
   }
   .contact .wrap{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:1.2rem}
   .contact h2{font-size:clamp(2rem,4.6vw,3.4rem);max-width:20ch}
   .contact p{color:var(--muted);max-width:52ch}
-  .mail{font-family:var(--serif);font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(255,59,48,.45);padding-bottom:2px}
+  .mail{font-family:var(--serif);font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(255,52,21,.45);padding-bottom:2px}
   .mail:hover{border-color:var(--accent)}
   .contact-lines{display:flex;flex-wrap:wrap;gap:.4rem .7rem;justify-content:center;align-items:center;font-size:.95rem;color:var(--muted)}
   .contact-lines a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--line-strong);padding-bottom:1px}
